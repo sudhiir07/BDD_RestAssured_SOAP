@@ -1,0 +1,1 @@
+{"uuid":"03427b44-48d5-4154-8b01-281105936730","name":"Scenario: Convert Celsius to Fahrenheit","children":["e831657e-ac96-45df-8b9d-eabb12d688fa"],"befores":[{"name":"hooks.Hooks.setup()","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1776761589640,"stop":1776761590333}],"afters":[],"start":1776761589638,"stop":1776761592441}

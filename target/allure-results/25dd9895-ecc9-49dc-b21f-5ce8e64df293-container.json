@@ -1,0 +1,1 @@
+{"uuid":"25dd9895-ecc9-49dc-b21f-5ce8e64df293","name":"Scenario Outline: Convert Celsius to Fahrenheit","children":["34157979-c6f4-47db-9636-9cd9e9fbac61"],"befores":[{"name":"hooks.Hooks.setup()","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1776767756749,"stop":1776767759745}],"afters":[],"start":1776767756744,"stop":1776767766923}
